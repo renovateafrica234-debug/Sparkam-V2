@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sparkam Studio — Brand, websites, apps, social media and video | Abuja</title>
+<meta name="description" content="Sparkam Studio by Renovate Africa: brand identity, websites, apps, social media management and video for Nigerian businesses. 20+ products shipped in 2026.">
+<meta property="og:title" content="Sparkam Studio — by Renovate Africa">
+<meta property="og:description" content="15 years of branding, built at AI speed. Nearly 20 products shipped in 2026.">
+<meta property="og:image" content="/autoclaw.webp">
+<meta name="theme-color" content="#004D40">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#004D40;--teal2:#00695C;--ink:#05231e;--cream:#F5F1E8;--lemon:#D4E157;--mute:#5b6b66;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.05}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--teal2)}
+section{padding:88px 0}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin:10px 0 18px}
+.lead{font-size:1.15rem;color:var(--mute);max-width:640px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav.s{background:rgba(245,241,232,.9);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.logo{font-family:Fraunces,serif;font-weight:800;font-size:1.35rem;color:var(--teal);text-decoration:none;letter-spacing:-.02em}
+.logo b{color:#9fb21c}
+.links{display:flex;gap:26px;align-items:center}
+a.l{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:500;opacity:.8}
+a.l:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--lemon);color:var(--ink);padding:13px 22px;border-radius:99px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:.95rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,225,87,.45)}
+.btn.dark{background:var(--teal);color:#fff}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid rgba(0,77,64,.3)}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+@media(max-width:820px){.links a.l{display:none}}
+
+/* hero stage */
+.hero{position:relative;min-height:100svh;background:linear-gradient(180deg,#eef0e4 0%,#e3eadb 55%,#cfe0d4 100%);color:var(--teal);overflow:hidden;padding:92px 0 0;display:flex;flex-direction:column}
+.hero .bg i{position:absolute;border-radius:50%;filter:blur(80px);animation:drift 20s ease-in-out infinite alternate}
+.hero .bg i:nth-child(1){width:520px;height:520px;background:#D4E157;opacity:.45;right:-120px;top:-80px}
+.hero .bg i:nth-child(2){width:520px;height:520px;background:#26A69A;opacity:.25;left:-160px;bottom:60px;animation-duration:26s}
+@keyframes drift{to{transform:translate(70px,50px) scale(1.18)}}
+.hgrid{width:100%;position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;flex:1}
+.tag{display:inline-block;border:1px solid rgba(0,77,64,.25);border-radius:99px;padding:6px 14px;font-size:.78rem;color:var(--teal);background:rgba(255,255,255,.5)}
+.hero h1{font-size:clamp(3rem,8.2vw,7.2rem);line-height:1;margin:16px 0 18px;display:flex;align-items:flex-start;gap:.22em;flex-wrap:nowrap}
+.hero h1 .lt{font-weight:400;color:var(--teal2);line-height:1.15}
+.sw{position:relative;display:inline-block;height:1.15em;overflow:hidden;vertical-align:bottom;transition:width .5s ease;padding-right:.08em}
+.sw b{line-height:1.15;position:absolute;left:0;top:0;font-weight:800;font-style:italic;color:var(--teal);transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.sw b.on{transform:none}
+.sw b.out{transform:translateY(-105%)}
+.sub{font-size:1.2rem;color:#35544c;max-width:520px;min-height:3.4em}
+.sub2{font-size:.95rem;color:var(--mute);max-width:520px;margin-top:6px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hr{position:relative;aspect-ratio:3/2;max-width:560px;justify-self:end;width:100%}
+.shot{position:absolute;inset:0;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(0,50,40,.28);opacity:0;transform:translateY(30px) rotate(2deg) scale(.96);transition:.8s cubic-bezier(.2,.8,.2,1);background:#fff}
+.shot.on{opacity:1;transform:rotate(-1.5deg);animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-10px) rotate(-.5deg)}}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot figcaption{position:absolute;left:14px;bottom:14px;background:rgba(245,241,232,.95);color:var(--ink);padding:7px 14px;border-radius:99px;font-size:.8rem;font-weight:600}
+.shot figcaption em{font-style:normal;color:var(--teal2);font-weight:500}
+
+/* route */
+.route{position:relative;z-index:2;height:170px;margin-top:0}
+.route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.route path{fill:none;stroke-width:2.5;stroke-linecap:round}
+.route .p0{stroke:rgba(0,77,64,.22)}
+.route .p1{stroke:var(--teal);stroke-dasharray:var(--len);stroke-dashoffset:var(--off);transition:stroke-dashoffset .9s cubic-bezier(.2,.8,.2,1)}
+.node{position:absolute;transform:translate(-50%,-50%);background:none;border:0;cursor:pointer;font-family:inherit;color:var(--teal);text-align:left}
+.node .dot{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--teal);font-size:.62rem;font-weight:700;transition:.4s}
+.node.on .dot,.node.done .dot{background:var(--teal);color:var(--lemon)}
+.node.on .dot{width:54px;height:54px;font-size:.85rem;box-shadow:0 0 0 8px rgba(0,77,64,.12);animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{50%{box-shadow:0 0 0 14px rgba(0,77,64,.06)}}
+.node .lb{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 8px);white-space:nowrap;text-align:center;font-size:.78rem;line-height:1.25;color:var(--mute)}
+.node .lb b{display:block;color:var(--ink);font-size:.88rem}
+.node.on .lb b{color:var(--teal)}
+.fab{position:absolute;z-index:3;right:28px;bottom:24px;width:96px;height:96px;border-radius:50%;background:var(--lemon);color:var(--ink);display:grid;place-items:center;text-align:center;font-weight:700;font-size:.82rem;line-height:1.15;text-decoration:none;box-shadow:0 12px 30px rgba(120,140,0,.35);transition:.25s}
+.fab:hover{transform:scale(1.08) rotate(-6deg)}
+@media(max-width:900px){
+ .hgrid{grid-template-columns:1fr;gap:24px}
+ .hr{justify-self:center;max-width:460px}
+ .hero h1{font-size:clamp(3rem,16vw,5.2rem)}
+ .route{height:150px}
+ .node .lb span{display:none}
+ .node .lb{font-size:.7rem}
+ .fab{display:none}
+}
+
+/* stat band */
+.band{background:var(--teal);color:#fff;padding:44px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{border-top:1px solid rgba(255,255,255,.25);padding-top:14px}
+.stat b{font-family:Fraunces,serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--lemon);display:block;line-height:1}
+.stat span{font-size:.85rem;color:#cfe3dc}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ticker */
+.ticker{background:var(--lemon);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:Fraunces,serif;font-size:1.25rem;font-weight:600}
+.ticker div{display:inline-block;animation:tk 38s linear infinite}
+.ticker span{margin:0 26px}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* work */
+.work{background:var(--teal);color:#fff}
+.work .eyebrow{color:var(--lemon)}
+.work .lead{color:#cfe3dc}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0}
+.chip{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff;border-radius:99px;padding:9px 18px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip.on,.chip:hover{background:var(--lemon);color:var(--ink);border-color:var(--lemon)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#00382f;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.25s;border:1px solid rgba(255,255,255,.08)}
+.card:hover{transform:translateY(-6px);border-color:var(--lemon)}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:#002a23}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .im img{transform:scale(1.06)}
+.card .ph{aspect-ratio:4/3;display:grid;place-items:center;font-family:Fraunces,serif;font-size:2.2rem;font-weight:800;color:var(--lemon);background:radial-gradient(circle at 30% 20%,#00897B,#00382f 70%);text-align:center;padding:16px}
+.card .bd{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.4rem}
+.card p{font-size:.92rem;color:#b9d3ca}
+.st{align-self:flex-start;font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:rgba(212,225,87,.16);color:var(--lemon)}
+.st.live{background:var(--lemon);color:var(--ink)}
+.card.hide{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+
+/* brand work */
+.bw{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:40px}
+.bw figure{border-radius:var(--r);overflow:hidden;position:relative;background:#e4dfd2;min-height:260px}
+.bw figure img{width:100%;height:100%;object-fit:cover}
+.bw figcaption{position:absolute;left:14px;bottom:14px;background:var(--cream);padding:6px 12px;border-radius:99px;font-size:.78rem;font-weight:600}
+.bw .tall{grid-row:span 2}
+@media(max-width:800px){.bw{grid-template-columns:1fr 1fr}.bw .tall{grid-row:auto}}
+
+/* founders */
+.fd{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.fd img{border-radius:var(--r);width:100%;max-height:560px;object-fit:cover}
+.fd blockquote{font-family:Fraunces,serif;font-size:1.5rem;line-height:1.3;margin:20px 0;color:var(--teal)}
+.pp{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.pp div b{display:block;font-family:Fraunces,serif;font-size:1.2rem}
+.pp div span{font-size:.88rem;color:var(--mute)}
+@media(max-width:800px){.fd{grid-template-columns:1fr;gap:30px}}
+
+/* traction */
+.tr{background:#fff}
+.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.tc{border-radius:var(--r);background:var(--cream);padding:28px}
+.tc b{font-family:Fraunces,serif;font-size:3rem;color:var(--teal);display:block;line-height:1}
+.tc span{font-size:.92rem;color:var(--mute)}
+@media(max-width:800px){.tg{grid-template-columns:1fr 1fr}}
+
+/* contact */
+.ct{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.ct:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--lemon);opacity:.18;filter:blur(80px);right:-120px;top:-100px;animation:drift 20s ease-in-out infinite alternate}
+.ct .wrap{position:relative}
+.ct .lead{color:#cfe3dc}
+form{display:grid;gap:12px;margin-top:30px;max-width:560px}
+input,select,textarea{width:100%;padding:15px 18px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+input::placeholder,textarea::placeholder{color:#a9c6bc}
+select option{color:#000}
+footer{background:var(--ink);color:#9bb5ab;padding:44px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
+footer a{text-decoration:none;margin-right:18px}
+footer a:hover{color:var(--lemon)}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ---- services + pricing additions (same system) ---- */
+.svc{background:var(--cream)}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.sc{background:#fff;border-radius:var(--r);padding:30px 28px 28px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(0,77,64,.08);transition:.3s;position:relative;overflow:hidden}
+.sc:hover{transform:translateY(-6px);border-color:var(--teal);box-shadow:0 18px 40px rgba(0,77,64,.12)}
+.sc .n{font-family:Fraunces,serif;font-style:italic;font-weight:800;font-size:3.2rem;line-height:1;color:var(--lemon);-webkit-text-stroke:1.5px var(--teal)}
+.sc h3{font-size:1.45rem;color:var(--teal)}
+.sc p{font-size:.94rem;color:var(--mute)}
+.sc ul{list-style:none;margin-top:4px;display:grid;gap:5px;font-size:.88rem;color:#35544c}
+.sc li:before{content:"✦ ";color:#9fb21c}
+.sc .from{margin-top:auto;padding-top:14px;font-size:.82rem;color:var(--mute)}
+.sc .from b{font-family:Fraunces,serif;font-size:1.25rem;color:var(--teal)}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.sg{grid-template-columns:1fr}}
+
+.mk{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.mk:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--lemon);opacity:.16;filter:blur(90px);left:-160px;bottom:-140px;animation:drift 22s ease-in-out infinite alternate}
+.mk .wrap{position:relative}
+.mk .eyebrow{color:var(--lemon)}
+.mk .lead{color:#cfe3dc}
+.mkgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.mk h2 em{font-style:italic;font-weight:800;color:var(--lemon)}
+.loop{display:grid;gap:12px;margin-top:6px}
+.lp{display:flex;gap:16px;align-items:flex-start;background:#00382f;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px 20px;transition:.25s}
+.lp:hover{border-color:var(--lemon);transform:translateX(6px)}
+.lp i{font-style:normal;flex:none;width:38px;height:38px;border-radius:50%;background:var(--lemon);color:var(--ink);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.lp b{display:block;font-family:Fraunces,serif;font-size:1.15rem}
+.lp span{font-size:.88rem;color:#b9d3ca}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
+.vd{border-radius:18px;padding:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px}
+.vd .play{width:42px;height:42px;border-radius:50%;background:var(--lemon);color:var(--ink);display:grid;place-items:center;font-size:.9rem;margin-bottom:8px}
+.vd h3{font-size:1.2rem}
+.vd p{font-size:.86rem;color:#b9d3ca}
+.vd b{font-family:Fraunces,serif;color:var(--lemon);font-size:1.15rem;margin-top:auto;padding-top:10px}
+@media(max-width:900px){.mkgrid{grid-template-columns:1fr;gap:30px}.vids{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.vids{grid-template-columns:1fr}}
+
+.pr{background:#fff}
+.pr .chips{margin:28px 0 8px}
+.pr .chip{color:var(--teal);border-color:rgba(0,77,64,.3)}
+.pr .chip.on,.pr .chip:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.pp3{display:none;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:22px}
+.pp3.on{display:grid;animation:fi .5s ease}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}}
+.pc{background:var(--cream);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:8px;border:1.5px solid transparent;transition:.25s}
+.pc:hover{border-color:var(--teal);transform:translateY(-4px)}
+.pc.hot{background:var(--teal);color:#fff}
+.pc .t{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--teal2)}
+.pc.hot .t{color:var(--lemon)}
+.pc h3{font-size:1.5rem}
+.pc .amt{font-family:Fraunces,serif;font-weight:800;font-size:2.3rem;color:var(--teal);line-height:1.1}
+.pc.hot .amt{color:var(--lemon)}
+.pc .amt small{font-family:Inter,sans-serif;font-weight:500;font-size:.8rem;color:var(--mute)}
+.pc.hot .amt small{color:#cfe3dc}
+.pc ul{list-style:none;display:grid;gap:6px;font-size:.9rem;margin:8px 0 14px}
+.pc li:before{content:"✓  ";color:#9fb21c;font-weight:700}
+.pc .btn{margin-top:auto;justify-content:center}
+.pc.hot .btn{background:var(--lemon)}
+.note{font-size:.85rem;color:var(--mute);margin-top:22px;max-width:720px}
+.wa{display:none}
+.wa.show{display:inline-flex}
+.card{position:relative}.card .stretch{position:absolute;inset:0;z-index:2}.card .go{margin-top:auto;padding-top:6px;font-weight:600;font-size:.85rem;color:var(--lemon)}.card.has-link{cursor:pointer}.card.has-link:hover .go{text-decoration:underline}.card .ph.fb{display:grid}</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">Sparkam<b>.</b>Studio</a>
+  <div class="links">
+    <a class="l" href="#services">Services</a><a class="l" href="#work">Work</a><a class="l" href="#pricing">Packages</a><a class="l" href="#studio">Founders</a>
+    <a class="btn" href="#contact">Start a project</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="bg"><i></i><i></i></div>
+  <div class="wrap hgrid">
+    <div>
+      <span class="tag">A Renovate Africa studio · Abuja, Nigeria</span>
+      <h1><span class="lt">We</span><span class="sw" id="sw"><b class="on">Brand.</b><b>Design.</b><b>Build.</b><b>Market.</b></span></h1>
+      <p class="sub" id="sub"></p>
+      <p class="sub2">Brand, websites, apps, social media and video for Nigerian businesses. 15 years of branding, built at AI speed.</p>
+      <div class="cta">
+        <a class="btn dark" href="#pricing">See what we do →</a>
+        <a class="btn ghost" href="#work">See what we've built</a>
+      </div>
+    </div>
+    <div class="hr" id="hr">
+      <figure class="shot on"><img src="/atarodo_h.webp" alt="Ata Rodo brand system"><figcaption>Ata Rodo <em>· brand</em></figcaption></figure>
+      <figure class="shot"><img src="/sundance.webp" alt="Sundance Paints PWA"><figcaption>Sundance Paints <em>· PWA</em></figcaption></figure>
+      <figure class="shot"><img src="/autoclaw_h.webp" alt="AutoClaw"><figcaption>AutoClaw <em>· AI sales engine</em></figcaption></figure>
+      <figure class="shot"><img src="/kilo.webp" alt="Kilo energy dashboard"><figcaption>Kilo <em>· energy management</em></figcaption></figure>
+    </div>
+  </div>
+  <div class="route" id="route">
+    <svg><path class="p0"/><path class="p1"/></svg>
+    <button class="node on" data-i="0"><span class="dot">01</span><span class="lb"><b>Brand</b><span>Identity people remember</span></span></button>
+    <button class="node" data-i="1"><span class="dot">02</span><span class="lb"><b>Design</b><span>Interface and flows, tested early</span></span></button>
+    <button class="node" data-i="2"><span class="dot">03</span><span class="lb"><b>Build</b><span>AI-speed engineering</span></span></button>
+    <button class="node" data-i="3"><span class="dot">04</span><span class="lb"><b>Market</b><span>Social, video and ads that sell</span></span></button>
+  </div>
+  <a class="fab" href="#contact">Start a<br>project ↗</a>
+</header>
+
+<div class="band"><div class="wrap stats">
+  <div class="stat"><b data-n="20" data-p="~">0</b><span>products built in 2026</span></div>
+  <div class="stat"><b data-n="15">0</b><span>years in branding</span></div>
+  <div class="stat"><b data-n="2">0</b><span>dealers ready to pay at AutoClaw go-live</span></div>
+  <div class="stat"><b data-n="40">0</b><span>beta members</span></div>
+</div></div>
+
+<div class="ticker"><div>
+  <span>Brand identity</span>✦<span>Websites</span>✦<span>Social media management</span>✦<span>UGC video</span>✦<span>AI ad films</span>✦<span>Apps and PWAs</span>✦<span>Real estate systems</span>✦<span>Design thinking</span>✦<span>Beauty</span>✦<span>Energy</span>✦<span>Automotive</span>✦
+  <span>Brand identity</span>✦<span>Websites</span>✦<span>Social media management</span>✦<span>UGC video</span>✦<span>AI ad films</span>✦<span>Apps and PWAs</span>✦<span>Real estate systems</span>✦<span>Design thinking</span>✦<span>Beauty</span>✦<span>Energy</span>✦<span>Automotive</span>✦
+</div></div>
+
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="eyebrow reveal">What we do</div>
+  <h2 class="reveal">One studio for the brand, the website and the marketing.</h2>
+  <p class="lead reveal">Most businesses juggle a designer, a developer and a social media person. We are all three, working from the same brief.</p>
+  <div class="sg">
+    <article class="sc reveal"><div class="n">01</div><h3>Brand identity</h3><p>Logo, colours, type, packaging and a kit your team can actually use.</p><ul><li>Logo and brand guide</li><li>Social and print templates</li></ul><div class="from"><b>Get a quote →</b></div></article>
+    <article class="sc reveal"><div class="n">02</div><h3>Websites</h3><p>Fast, mobile-first sites that explain what you sell and make it easy to message you.</p><ul><li>Business and portfolio sites</li><li>Booking, WhatsApp and lead forms</li></ul><div class="from"><b>Get a quote →</b></div></article>
+    <article class="sc reveal"><div class="n">03</div><h3>Web development</h3><p>Stores, portals and dashboards with logins, payments and your own data.</p><ul><li>E-commerce and Paystack</li><li>Admin and customer areas</li></ul><div class="from"><b>Get a quote →</b></div></article>
+    <article class="sc reveal"><div class="n">04</div><h3>Apps and AI tools</h3><p>Custom apps, PWAs and AI assistants. Our command centre builds run a whole operation from one screen.</p><ul><li>PWAs and AI automation</li><li>Command centres and CRMs</li></ul><div class="from"><b>Get a quote →</b></div></article>
+    <article class="sc reveal"><div class="n">05</div><h3>Social media</h3><p>We plan, design, write and post, then report what worked. A real content calendar, every month.</p><ul><li>Posts, reels and stories</li><li>Monthly performance report</li></ul><div class="from"><b>Get a quote →</b></div></article>
+    <article class="sc reveal"><div class="n">06</div><h3>Video and UGC</h3><p>UGC-style ads and AI-made brand films that stop the scroll without a film crew.</p><ul><li>UGC video packs</li><li>AI ad films and brand stories</li></ul><div class="from"><b>Get a quote →</b></div></article>
+  </div>
+</div></section>
+
+
+<section class="work" id="work"><div class="wrap">
+  <div class="eyebrow reveal">Portfolio</div>
+  <h2 class="reveal">Nearly 20 products. Here are the ones to know.</h2>
+  <p class="lead reveal">Across automotive, energy, agriculture, publishing, compliance, beauty and events.</p>
+  <div class="chips" id="chips">
+    <button class="chip on" data-f="all">All</button>
+    <button class="chip" data-f="social">Social media & brand</button>
+    <button class="chip" data-f="auto">Auto, mobility & energy</button>
+    <button class="chip" data-f="agri">Agriculture</button>
+    <button class="chip" data-f="media">Media & events</button>
+    <button class="chip" data-f="brand">Brand, consumer & compliance</button>
+  </div>
+  <div class="grid">
+    <article class="card has-link" data-c="social"><div class="im"><img loading="lazy" src="/alphalounge.webp" alt="Alpha Lounge event flyers"></div><div class="bd"><span class="st live">4 years · ongoing client</span><h3>Alpha Lounge, London</h3><p>Social media content and event flyers for a London lounge and restaurant, four years running. The page is now at 38.1K followers.</p><span class="go">View on Instagram →</span></div><a class="stretch" href="https://www.instagram.com/alphaloungebar/" target="_blank" rel="noopener" aria-label="Open Alpha Lounge, London"></a></article>
+    <article class="card has-link" data-c="social"><div class="im"><img loading="lazy" src="/zelda.webp" alt="Zelda Aesthetic Clinic campaign designs"></div><div class="bd"><span class="st">New brand</span><h3>Zelda Aesthetic Clinic</h3><p>Brand identity, Instagram launch content and website for a new aesthetics clinic in Lagos.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://zeldaaestheticsclinic.com" target="_blank" rel="noopener" aria-label="Open Zelda Aesthetic Clinic"></a></article>
+    <article class="card has-link" data-c="auto"><div class="im"><img loading="lazy" src="/autoclaw.webp" alt="AutoClaw brand sheet"></div><div class="bd"><span class="st">Going live</span><h3>AutoClaw</h3><p>AI car sales engine for Abuja dealerships, built to help dealers sell faster. Two dealers are ready to pay at go-live.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://auto-claw-tau.vercel.app/" target="_blank" rel="noopener" aria-label="Open AutoClaw"></a></article>
+    <article class="card" data-c="auto"><div class="im"><img loading="lazy" src="/kilo.webp" alt="Kilo energy dashboard"></div><div class="bd"><span class="st">New · Prototype</span><h3>Kilo</h3><p>AI energy management for homes and sites: solar, battery, grid and generator in one live view, with tariff band tracking in naira.</p></div></article>
+    <article class="card has-link" data-c="media"><div class="im"><img loading="lazy" src="/voyager.webp" alt="Voyager Magazine app"></div><div class="bd"><span class="st live">Live · paying client</span><h3>Voyager Magazine</h3><p>RAG-powered digital magazine, deployed and in use as a PWA.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://app.voyagersmagazine.com/" target="_blank" rel="noopener" aria-label="Open Voyager Magazine"></a></article>
+    <article class="card has-link" data-c="brand"><div class="im"><img loading="lazy" src="/naija.webp" alt="NaijaComply"></div><div class="bd"><span class="st">Deployed</span><h3>NaijaComply</h3><p>Regulatory compliance platform that helps Nigerian businesses stay on the right side of the rules.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://naijacomply-wine.vercel.app/" target="_blank" rel="noopener" aria-label="Open NaijaComply"></a></article>
+    <article class="card has-link" data-c="brand"><div class="im"><img loading="lazy" src="/zeezain.webp" alt="Zee Zain skincare app"></div><div class="bd"><span class="st">New brand</span><h3>Zee Zain</h3><p>Personal skincare companion: gentle Korean barrier formulas matched to your skin, tone goals and budget, with an AI skin scan.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://zee-zain.vercel.app/" target="_blank" rel="noopener" aria-label="Open Zee Zain"></a></article>
+    <article class="card has-link" data-c="auto"><div class="im"><img loading="lazy" src="/dac_use.webp" alt="Dial A Charge"></div><div class="bd"><span class="st">Built</span><h3>Dial A Charge</h3><p>Mobile EV charging on demand, built for the era arriving in Nigeria.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://renovateafrica234-debug-dial-a-char.vercel.app/" target="_blank" rel="noopener" aria-label="Open Dial A Charge"></a></article>
+    <article class="card has-link" data-c="agri"><div class="im"><img loading="lazy" src="/farmads.webp" alt="FarmAds.ng"></div><div class="bd"><span class="st">Built</span><h3>FarmAds</h3><p>AI brokerage, weather intelligence and escrow payments connecting Nigerian farms to global buyers.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://farm-ads-ng.vercel.app/" target="_blank" rel="noopener" aria-label="Open FarmAds"></a></article>
+    <article class="card has-link" data-c="brand"><div class="im"><img loading="lazy" src="/sundance.webp" alt="Sundance Paints PWA"></div><div class="bd"><span class="st">Built</span><h3>Sundance Paints</h3><p>Paint brand PWA with an e-store and a Snap &amp; See colour feature for the Abuja flagship.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://sundance-paints-pwa.vercel.app/" target="_blank" rel="noopener" aria-label="Open Sundance Paints"></a></article>
+    <article class="card has-link" data-c="brand"><div class="im"><img loading="lazy" src="/sunnygreens.webp" alt="Sunny Greens"></div><div class="bd"><span class="st">Built</span><h3>Sunny Greens</h3><p>Fashion storefront for "The Return Collection" SS27.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://sunnygreens.vercel.app/" target="_blank" rel="noopener" aria-label="Open Sunny Greens"></a></article>
+    <article class="card" data-c="brand"><div class="im"><img loading="lazy" src="/atarodo.webp" alt="Ata Rodo hot sauce"></div><div class="bd"><span class="st">Brand</span><h3>Ata Rodo</h3><p>Full brand creation for a Nigerian hot sauce, from formula story to pre-launch campaign.</p></div></article>
+    <article class="card has-link" data-c="auto"><div class="ph">ParkEasy</div><div class="bd"><span class="st">Built</span><h3>ParkEasy</h3><p>Subscription navigation to car lots, with a driver app and toll agent interface.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://park-easy-phi.vercel.app/" target="_blank" rel="noopener" aria-label="Open ParkEasy"></a></article>
+    <article class="card" data-c="media"><div class="ph">GatePass</div><div class="bd"><span class="st">Built</span><h3>GatePass</h3><p>Find bouncers and security crews for events and venues, with encoded ticketing.</p></div></article>
+    <article class="card has-link" data-c="agri"><div class="ph">DialAFarm</div><div class="bd"><span class="st">Built</span><h3>DialAFarm</h3><p>Farmer-to-consumer purchasing, cutting out the middle layers.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://dialafarm.vercel.app/" target="_blank" rel="noopener" aria-label="Open DialAFarm"></a></article>
+    <article class="card has-link" data-c="media"><div class="ph">GitCast</div><div class="bd"><span class="st">Built</span><h3>GitCast</h3><p>AI character engine that builds culturally grounded African character profiles and export-ready bibles for film and TV.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://gitcast.vercel.app/" target="_blank" rel="noopener" aria-label="Open GitCast"></a></article>
+    <article class="card has-link" data-c="media"><div class="ph">Abuja Digest</div><div class="bd"><span class="st">Built</span><h3>Abuja Digest</h3><p>A living atlas for Abuja and the FCT: verified land and expansion information, local talent and community practices.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://abuja-digest.vercel.app/" target="_blank" rel="noopener" aria-label="Open Abuja Digest"></a></article>
+    <article class="card has-link" data-c="brand"><div class="ph">Suya Burger</div><div class="bd"><span class="st">Built</span><h3>Suya Burger</h3><p>Pre-order site for suya-spiced burgers with homemade buns, made to order with free estate delivery.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://suya-burger.vercel.app/" target="_blank" rel="noopener" aria-label="Open Suya Burger"></a></article>
+    <article class="card has-link" data-c="brand"><div class="ph">Spunky Data</div><div class="bd"><span class="st">Built</span><h3>Spunky Data</h3><p>Consented, audited African voice, motion and taste datasets for AI training, created by the people whose culture they represent.</p><span class="go">Visit site →</span></div><a class="stretch" href="https://spunky-data-three.vercel.app/" target="_blank" rel="noopener" aria-label="Open Spunky Data"></a></article>
+  </div></section>
+
+<section id="brand"><div class="wrap">
+  <div class="eyebrow reveal">The craft</div>
+  <h2 class="reveal">Fifteen years of brand work sits under every product.</h2>
+  <p class="lead reveal">Identity, packaging, campaigns and content. It's why our products look and feel like real companies from day one.</p>
+  <div class="bw">
+    <figure class="tall reveal"><img loading="lazy" src="/culture.webp" alt="Culture Bliss brand"><figcaption>Culture Bliss</figcaption></figure>
+    <figure class="reveal"><img loading="lazy" src="/dac_kit.webp" alt="Dial A Charge brand kit"><figcaption>Dial A Charge kit</figcaption></figure>
+    <figure class="reveal"><img loading="lazy" src="/paystack.webp" alt="Paystack brand kit"><figcaption>Paystack kit</figcaption></figure>
+    <figure class="reveal"><img loading="lazy" src="/van.webp" alt="Branded van"><figcaption>Fleet branding</figcaption></figure>
+    <figure class="reveal"><img loading="lazy" src="/story.webp" alt="48hr brand storyboard"><figcaption>48hr Launch a Brand</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="mk" id="marketing"><div class="wrap">
+  <div class="mkgrid">
+    <div>
+      <div class="eyebrow reveal">Marketing</div>
+      <h2 class="reveal">Looking good is step one. <em>Being seen</em> is the job.</h2>
+      <p class="lead reveal">We run your social media and make the video that goes with it, so the brand we build for you keeps working after launch.</p>
+      <div class="cta reveal"><a class="btn" href="#pricing">See the packages →</a><a class="btn ghost wa" style="color:#fff;border-color:rgba(255,255,255,.4)" href="#">Chat on WhatsApp</a></div>
+    </div>
+    <div class="loop reveal">
+      <div class="lp"><i>1</i><div><b>Plan</b><span>A monthly content calendar built around your offers and your customers.</span></div></div>
+      <div class="lp"><i>2</i><div><b>Create</b><span>Designs, captions, reels and UGC-style video, all in your brand.</span></div></div>
+      <div class="lp"><i>3</i><div><b>Post</b><span>We publish on schedule and reply to the first wave of comments.</span></div></div>
+      <div class="lp"><i>4</i><div><b>Report</b><span>A short monthly report: what worked, what we change next.</span></div></div>
+    </div>
+  </div>
+  <div class="vids">
+    <div class="vd reveal"><div class="play">▶</div><h3>UGC video pack</h3><p>3 short UGC-style videos for ads and reels.</p><b>Ask for a quote</b></div>
+    <div class="vd reveal"><div class="play">▶</div><h3>AI ad film</h3><p>A polished cinematic ad for your product or launch.</p><b>Ask for a quote</b></div>
+    <div class="vd reveal"><div class="play">▶</div><h3>Brand story film</h3><p>Your origin story and values, told in one film.</p><b>Ask for a quote</b></div>
+    <div class="vd reveal"><div class="play">▶</div><h3>Monthly video plan</h3><p>8 videos a month, 3-month minimum.</p><b>Ask for a quote</b></div>
+  </div>
+</div></section>
+
+<section class="pr" id="pricing"><div class="wrap">
+  <div class="eyebrow reveal">Packages</div>
+  <h2 class="reveal">Pick a starting point.</h2>
+  <p class="lead reveal">Every project gets a fixed written quote after a short call, so you only pay for what you need. 50% to start, 50% on delivery.</p>
+  <div class="chips" id="pchips">
+    <button class="chip on" data-p="p1">Websites</button>
+    <button class="chip" data-p="p2">Apps and AI</button>
+    <button class="chip" data-p="p3">Brand and social</button>
+    <button class="chip" data-p="p4">Video</button>
+  </div>
+  <div class="pp3 on" id="p1"><article class="pc"><span class="t">Websites</span><h3>Starter website</h3><ul><li>Up to 5 pages</li><li>Mobile-first design</li><li>WhatsApp and contact buttons</li><li>Basic SEO and fast hosting</li></ul><a class="btn" href="#contact" data-pick="Starter website">Get a quote →</a></article><article class="pc hot"><span class="t">Websites</span><h3>Business website</h3><ul><li>Up to 10 pages</li><li>Booking or lead forms</li><li>Blog or product pages</li><li>Analytics set up</li></ul><a class="btn" href="#contact" data-pick="Business website">Get a quote →</a></article><article class="pc"><span class="t">Web development</span><h3>Web development</h3><ul><li>Stores, portals, dashboards</li><li>Logins and Paystack payments</li><li>Admin area</li><li>Your data, your database</li></ul><a class="btn" href="#contact" data-pick="Web development">Get a quote →</a></article></div>
+  <div class="pp3" id="p2"><article class="pc"><span class="t">Apps and AI</span><h3>Custom app or AI tool</h3><ul><li>Custom PWA or web app</li><li>AI assistants and automation</li><li>Built and tested with real users</li><li>Handover and training</li></ul><a class="btn" href="#contact" data-pick="Custom app or AI tool">Get a quote →</a></article><article class="pc hot"><span class="t">Advanced</span><h3>Command centre build</h3><ul><li>One screen to run the business</li><li>CRM, sales and reporting</li><li>Real estate: interactive property previews and lead capture</li><li>Quoted per project</li></ul><a class="btn" href="#contact" data-pick="Command centre build">Get a quote →</a></article></div>
+  <div class="pp3" id="p3"><article class="pc"><span class="t">Brand</span><h3>Brand identity</h3><ul><li>Logo and colour palette</li><li>Typography and mini guide</li><li>Social media profile kit</li></ul><a class="btn" href="#contact" data-pick="Brand identity">Get a quote →</a></article><article class="pc hot"><span class="t">Brand</span><h3>Premium brand</h3><ul><li>Full identity system</li><li>Packaging or print direction</li><li>Templates for social and print</li><li>Complete brand guide</li></ul><a class="btn" href="#contact" data-pick="Premium brand">Get a quote →</a></article><article class="pc"><span class="t">Social media</span><h3>Social media management</h3><ul><li>Content calendar</li><li>Designs, captions and posting</li><li>Monthly performance report</li></ul><a class="btn" href="#contact" data-pick="Social media management">Get a quote →</a></article></div>
+  <div class="pp3" id="p4"><article class="pc"><span class="t">Video</span><h3>UGC video pack</h3><ul><li>UGC-style short videos</li><li>Hooks, captions and edits</li><li>Ready for ads and reels</li></ul><a class="btn" href="#contact" data-pick="UGC video pack">Get a quote →</a></article><article class="pc hot"><span class="t">Video</span><h3>AI ad film</h3><ul><li>Cinematic product or launch ad</li><li>Script, visuals and sound</li><li>Cut-downs for social</li></ul><a class="btn" href="#contact" data-pick="AI ad film">Get a quote →</a></article><article class="pc"><span class="t">Video</span><h3>Brand story film</h3><ul><li>Origin story and values</li><li>Voice-over and music</li><li>Hero film plus clips</li></ul><a class="btn" href="#contact" data-pick="Brand story film">Get a quote →</a></article><article class="pc"><span class="t">Video</span><h3>Monthly video plan</h3><ul><li>8 videos each month</li><li>Content planning included</li><li>3-month minimum</li></ul><a class="btn" href="#contact" data-pick="Monthly video plan">Get a quote →</a></article></div>
+  <p class="note">Hosting, domains and ad spend are paid directly to the providers. Not sure which fits? Tell us what you sell and we will recommend one.</p>
+</div></section>
+
+<section id="studio" style="background:#fff"><div class="wrap fd">
+  <img class="reveal" loading="lazy" src="/founders.webp" alt="Sunny Oisamoje and Zeeter Oliver">
+  <div class="reveal">
+    <div class="eyebrow">Founders</div>
+    <h2>Two builders, one studio.</h2>
+    <blockquote>Our edge is simple: we've spent 15 years making brands people remember, and now we can build the product behind them in weeks.</blockquote>
+    <p class="lead">Renovate Africa is a creative technology studio in Abuja. Sparkam Studio is its product arm, building for African and global markets.</p>
+    <div class="pp">
+      <div><b>Sunny Oisamoje</b><span>Founder & CEO, Renovate Africa</span></div>
+      <div><b>Zeeter Oliver</b><span>Co-founder</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="tr" id="traction"><div class="wrap">
+  <div class="eyebrow reveal">Traction</div>
+  <h2 class="reveal">Early, real, and moving.</h2>
+  <div class="tg">
+    <div class="tc reveal"><b>~20</b><span>products built this year</span></div>
+    <div class="tc reveal"><b>1</b><span>paying client, Voyager Magazine</span></div>
+    <div class="tc reveal"><b>2</b><span>Abuja dealers ready to pay at AutoClaw go-live</span></div>
+    <div class="tc reveal"><b>40</b><span>beta members</span></div>
+  </div>
+</div></section>
+
+<section class="ct" id="contact"><div class="wrap">
+  <div class="eyebrow" style="color:var(--lemon)">Work with us</div>
+  <h2>Got an idea, a brand or a business that needs a product?</h2>
+  <p class="lead">Tell us what you sell and what you need. We'll reply within two working days with a fixed quote. Investors and partners, use the same form.</p>
+  <form id="f">
+    <input name="name" placeholder="Your name" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <select name="type"><option>Website</option><option>Brand identity</option><option>Social media management</option><option>Video or UGC</option><option>New product or app</option><option>Investment / partnership</option><option>Something else</option></select>
+    <textarea name="msg" rows="4" placeholder="What does your business sell, and what do you need?"></textarea>
+    <button class="btn" type="submit">Send message →</button>
+    <a class="btn ghost wa" style="color:#fff;border-color:rgba(255,255,255,.4)" href="#">Chat on WhatsApp</a>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff">Sparkam Studio</b> · a Renovate Africa company · Abuja, Nigeria</div>
+  <div><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/signup.html">Sparkam Music (beta)</a><a href="https://renovateafrica.com">renovateafrica.com</a></div>
+</div></footer>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+// images: fall back between /name.webp and /img/name.webp
+document.querySelectorAll('img').forEach(im=>im.addEventListener('error',function(){
+  if(this.dataset.t)return;this.dataset.t=1;
+  const u=new URL(this.src);const p=u.pathname;
+  this.src=p.startsWith('/img/')?p.replace('/img/','/'):'/img'+p;
+}));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// count up
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.n,p=el.dataset.p||'';let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.ceil(n/30));if(i>=n){i=n;clearInterval(t)}el.textContent=p+i},40);co.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+// filter
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f));
+});
+// contact -> opens mail client
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();const d=new FormData(e.target);
+  location.href='mailto:renovateafrica234@gmail.com?subject='+encodeURIComponent('Sparkam Studio enquiry: '+d.get('type'))+'&body='+encodeURIComponent(d.get('msg')+'\n\n'+d.get('name')+' ('+d.get('email')+')');
+});
+
+
+// pricing tabs
+const WHATSAPP="2349159199036"; // e.g. "2348012345678" — shows the WhatsApp buttons when set
+document.getElementById('pchips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('#pchips .chip').forEach(c=>c.classList.toggle('on',c===b));
+  document.querySelectorAll('.pp3').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p));
+});
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{
+  const f=document.getElementById('f');const t=f.querySelector('textarea');if(!t.value)t.value='I am interested in: '+a.dataset.pick+'. ';
+}));
+if(WHATSAPP)document.querySelectorAll('.wa').forEach(a=>{a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hi Sunny, I saw sparkam.ng and I would like to talk about ');a.classList.add('show')});
+
+// ---------- hero stage ----------
+const words=[...document.querySelectorAll('#sw b')],shots=[...document.querySelectorAll('.shot')],nodes=[...document.querySelectorAll('.node')];
+const subs=['Identity first. Fifteen years of brands people remember, from packaging to product.','Design thinking shapes the interface and the flows before a line of code is written.','AI-speed engineering turns the design into a working product in weeks, not quarters.','Social media, UGC and AI video keep you in front of customers every week, so the launch keeps working.'];
+const sub=document.getElementById('sub'),route=document.getElementById('route');
+const p0=route.querySelector('.p0'),p1=route.querySelector('.p1');
+let cur=0,timer;
+function path(){
+  const r=route.getBoundingClientRect();
+  const pts=nodes.map(n=>{const b=n.getBoundingClientRect();return[b.left+b.width/2-r.left,b.top+b.height/2-r.top]});
+  const n0=nodes.map((n,i)=>i);
+  // position nodes in a wave
+  const W=r.width,H=r.height,xs=[.14,.38,.62,.86].map(v=>v*W),ys=[.3,.52,.26,.48].map(v=>v*H);
+  nodes.forEach((n,i)=>{n.style.left=xs[i]+'px';n.style.top=ys[i]+'px'});
+  let d=`M0 ${H*.3} C ${xs[0]*.5} ${H*.3}, ${xs[0]*.6} ${ys[0]}, ${xs[0]} ${ys[0]}`;
+  for(let i=1;i<4;i++){const mx=(xs[i-1]+xs[i])/2;d+=` C ${mx} ${ys[i-1]}, ${mx} ${ys[i]}, ${xs[i]} ${ys[i]}`}
+  d+=` C ${xs[3]+(W-xs[3])*.5} ${ys[3]}, ${W} ${H*.55}, ${W} ${H*.35}`;
+  p0.setAttribute('d',d);p1.setAttribute('d',d);
+  const L=p1.getTotalLength();p1.style.setProperty('--len',L);p1.dataset.L=L;
+  setProg();
+}
+function setProg(){
+  const L=+p1.dataset.L||0;
+  // progress = fraction of path up to the current node (approx by node x)
+  const f=[.2,.42,.64,.86][cur];
+  p1.style.setProperty('--off',L*(1-f));
+}
+function go(i){
+  const prev=cur;cur=(i+4)%4;
+  words.forEach((w,k)=>{w.classList.toggle('on',k===cur);w.classList.toggle('out',k===prev&&k!==cur)});
+  setTimeout(()=>words.forEach((w,k)=>{if(k!==cur)w.classList.remove('out')}),760);
+  shots.forEach((s,k)=>s.classList.toggle('on',k===cur));
+  nodes.forEach((n,k)=>{n.classList.toggle('on',k===cur);n.classList.toggle('done',k<cur)});
+  sub.textContent=subs[cur];setProg();fit();
+}
+function fit(){const sw=document.getElementById('sw');sw.style.width=words[cur].scrollWidth+'px'}
+function start(){clearInterval(timer);if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;timer=setInterval(()=>go(cur+1),4500)}
+nodes.forEach(n=>n.addEventListener('click',()=>{go(+n.dataset.i);start()}));
+document.querySelector('.hero').addEventListener('mouseenter',()=>clearInterval(timer));
+document.querySelector('.hero').addEventListener('mouseleave',start);
+addEventListener('resize',path);
+document.fonts&&document.fonts.ready.then(()=>{path();fit()});addEventListener('resize',fit);
+path();go(0);start();
+</script>
+<script>document.querySelectorAll(".card .im img").forEach(function(i){function f(){var d=document.createElement("div");d.className="ph";d.textContent=i.closest(".card").querySelector("h3").textContent;i.parentNode.replaceWith(d)}i.addEventListener("error",f);window.addEventListener("load",function(){if(i.isConnected&&i.complete&&i.naturalWidth===0)f()})})</script></body>
+</html>
